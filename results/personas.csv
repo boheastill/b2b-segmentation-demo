@@ -1,0 +1,4 @@
+cluster,size,share,distinguishing,dominant_biz,avg_monthly_spend
+2,460,19%,high age (+1.0σ); high household_income_k (+1.6σ); high seats (+1.7σ),franchise,417.0
+0,738,31%,high sessions_per_week (+1.2σ),agency,197.0
+1,1202,50%,low sessions_per_week (-0.8σ); low household_income_k (-0.8σ); low seats (-0.7σ),contractor,38.0
