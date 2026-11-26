@@ -71,4 +71,4 @@ MIT.
 
 ---
 
-**Author**: [Bohea](https://boheastill.com) — independent industrial software engineer (Shenzhen). Operator HMIs · device integration · machine data into your customer's ERP. More runnable demos & engineering notes on the site.
+**Need customer or operational data pipelines validated beyond surface charts?** I build reproducible data & analytics workflows with holdout and stability gates → **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-b2b-seg)**
